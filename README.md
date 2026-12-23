@@ -1,50 +1,56 @@
-# Hi, I'm Tolu Babatunde 👋
-**Optimisation Researcher | PhD Computational Mathematics | Quantum and classical optimisation**
+# Hi, I'm Tolu Babatunde
 
-I build data pipelines and optimisation solvers, including an exact MILP pipeline and a QUBO encoding for SCPR, and an edge-AI energy monitor on a Raspberry Pi 5.
+**AI evaluation and optimisation researcher | PhD Computational Mathematics | Lecturer in computing**
 
-Lecturer in computing, teaching cloud security, information security management and applied cryptography.
+I test whether claims about AI systems hold up when someone else checks them. My PhD introduced the Set Covering Problem with Reasons (SCPR), and I now use exact solvers to check AI agents as well as optimisation problems. I have also scored frontier language model outputs against rubrics since 2024, and I teach cloud security, information security management and applied cryptography.
 
----
-### 🔬 What I work on
-- **Combinatorial Optimisation**: I introduced the *Set Covering Problem with Reasons* (SCPR), a new class of optimisation problems arising from SMT solving. I built the full pipeline: data ingestion, automated preprocessing, heuristic solvers, and exact MILP solving. In [scpr-qubo](https://github.com/ToluPeazy/scpr-qubo), I encode SCPR exactly as a QUBO for quantum annealing, with Beasley pre-reduction and a verification harness, and I am testing it on D-Wave hardware.
-- **Edge AI & IoT**: I am building **Smart-Lite Insight**, an edge-AI energy monitoring and anomaly detection system that runs on a Raspberry Pi 5.
-- **FDE Recovery & Cryptographic Diagnostics**: I am building CipherRescue, an open-source bootable recovery framework that applies SCPR to diagnose Full Disk Encryption failures across BitLocker, LUKS2, VeraCrypt, and TCG Opal.
-- **ML for Bioinformatics**: I applied SCPR to functional enrichment analysis on TCGA cancer datasets to identify disease-associated gene sets.
-### 🛠️ Tech stack
-```text
-Languages:      Python, SQL, Bash, JavaScript
-Data & ML:      Pandas, NumPy, Scikit-learn, SciPy, PuLP, Matplotlib
-Quantum:        D-Wave Ocean SDK (dimod, dwave-system), minorminer, QUBO/Ising modelling
-Infrastructure: Git, Linux, Docker, CI/CD, REST APIs, pytest, GitHub Actions
-Visualisation:  Power BI, Matplotlib, Seaborn
-Cloud:          Google Cloud, Azure fundamentals
-```
-### 📌 Featured projects
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**Smart-Lite Insight**](https://github.com/ToluPeazy/smart-lite-insight) | Edge-AI energy monitoring & anomaly detection on Raspberry Pi 5 | Python, RPi5, ML |
-| [**CipherRescue**](https://github.com/ToluPeazy/CipherRescue) | Bootable FDE recovery framework with LP-optimal diagnostic engine | Python, LP, MILP |
-| [**SCPR Supplementary Files**](https://doi.org/10.5281/zenodo.15326494) | Datasets, algorithms & solvers for the Set Covering Problem with Reasons | Python, LP, MILP |
-| [**scpr-qubo**](https://github.com/ToluPeazy/scpr-qubo) | Exact SCPR-to-QUBO encoding with Beasley reduction and a verification harness | Python, dimod, D-Wave Ocean |
-### 📄 Publications
-- M. Ajao-Olarinoye, **A. Babatunde**, A. Sadeghimanesh, F. He, M. England. *"Physics-Informed Multi-Quantile Forecasting for Risk-Averse NHS Critical-Care Surge Allocation."* In *Proceedings of the 25th UK Workshop on Computational Intelligence (UKCI 2026)*, Advances in Intelligent Systems and Computing, Springer, 2026. In press. [Coventry Pure](https://pureportal.coventry.ac.uk/en/publications/physics-informed-multi-quantile-forecasting-for-risk-averse-nhs-c/)
-- **A. Babatunde**, M. England, A. Sadeghimanesh. *"Optimising Cylindrical Algebraic Coverings for Use in SMT by Solving a Set Covering Problem with Reasons."* Preprint, [arXiv:2601.14424](https://arxiv.org/abs/2601.14424) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15326494.svg)](https://doi.org/10.5281/zenodo.15326494)
-- S. Jonah, Q. Moses, **A. Babatunde**, M. Ajao-Olarinoye, D. Bammeke. *"LLMs for Agentic Home Energy Management."* Preprint, [arXiv:2607.04569](https://arxiv.org/abs/2607.04569)
-- S. Jonah, Q. Moses, **A. Babatunde**, M. Ajao-Olarinoye, D. Bammeke. *"Adaptive Weather-Aware Home Energy Management through Large Language Model-Based Appliance Scheduling."* Preprint, SSRN. [doi:10.2139/ssrn.7289632](https://doi.org/10.2139/ssrn.7289632)
-- **A. T. Babatunde**. *"Encoding the Set Covering Problem with Reasons as a QUBO: Equivalence, Beasley Pre-Reduction, and Post-Q Variable Fixing."* Technical report, 2025. [Source](https://github.com/ToluPeazy/scpr-qubo/tree/main/paper)
-### 🏅 Credentials
-- 🎓 **PhD Computational Mathematics**: Coventry University (2026)
-- 🏛️ **STEM for Britain Finalist**: Poster presentation at the UK Parliament (2024)
-- 🏛️ **Delegate**: British Council Sponsored UK-Pakistan Mobility Program (2023) 
-- 🎤 **Speaker**: International Congress on Mathematical Software, Durham (2024) | OR68 Conference, Nottingham (2026)
-- 📜 **Microsoft Certified Professional**: Power BI (Active) | Product Management Certificate, ProductDive (2021)
-- ☁️ **Google Cloud Innovator** | Google ML Crash Course (14 badges)
-- 🤝 Member, **The OR Society** | **Chartered Management Institute** (MCMI)
-### 🌍 Community
-**Head of AI Literacy** | **Head of Academic Research** | **Governance Council Member** at the African Institute for Artificial Intelligence: building AI education content for African learners, including curriculum design and offline deployment strategies.
-### 📫 Let's connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/tolu-babatunde-0ba37739)
-[![Google Dev](https://img.shields.io/badge/Google%20Dev-4285F4?style=flat&logo=google&logoColor=white)](https://g.dev/tolupeazy)
-[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/6604262)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:babatunde.tolulope@outlook.com)
+## Current work
+
+| Project | What it does | Status |
+|---|---|---|
+| [**oracle-integrity-eval**](https://github.com/ToluPeazy/oracle-integrity-eval) | Tests whether AI agents break a hard rule when a cost target rewards it, whether they admit it, and whether an AI monitor notices. A solver works out the right answer first. | Built and tested on a mock model; pilot next |
+| [**Smart-Lite Insight**](https://github.com/ToluPeazy/smart-lite-insight) | Flags unusual patterns in household energy data on a Raspberry Pi 5. The [paper](https://arxiv.org/abs/2612.08434) audits the project's own claims against its code. | Released; two audit items open |
+| [**CipherRescue**](https://github.com/ToluPeazy/CipherRescue) | Uses SCPR to work out why a full-disk encryption system has failed. | Pre-alpha: diagnostic engine tested, first dataset published, bootable recovery planned |
+| [**scpr-qubo**](https://github.com/ToluPeazy/scpr-qubo) | Encodes SCPR for quantum annealing and checks the result against brute force. | Tested on classical solvers; quantum hardware runs planned |
+
+## Open datasets
+
+- **CipherRescue Stream 1 Synthetic SCPR Corpus**, version 0.1.0 (2026). 13,500 synthetic instances, each with a known diagnosis to test solvers against. CC BY 4.0. [doi:10.5281/zenodo.25109889](https://doi.org/10.5281/zenodo.25109889)
+- **Supplementary Files for SCPR**, version 1.0 (2025). Random and real-world SCPR instances from my PhD, with the algorithms that solve them. [doi:10.5281/zenodo.15326494](https://doi.org/10.5281/zenodo.15326494)
+
+## Governance and AI literacy
+
+I am Head of AI Literacy, Head of Academic Research and a Governance Council member at the African Institute for Artificial Intelligence (AI4AI). I wrote the four principles behind its AI governance policy, and the content for an offline app that introduces AI to new learners in Africa.
+
+## Publications
+
+- **A. T. Babatunde**. *Deploying an Unsupervised Household-Energy Anomaly Detector on a Raspberry Pi 5: Measured Costs and an Audit of Claims Against Code.* Preprint, 2026. [arXiv:2612.08434](https://arxiv.org/abs/2612.08434)
+- S. Jonah, O. Akinseloyin, M. Ajao-Olarinoye, **A. Babatunde**. *Controlled Evaluation of Graph and Multimodal Augmentation in RAG for Document Question Answering.* Preprint, 2026. [arXiv:2607.16604](https://arxiv.org/abs/2607.16604)
+- S. Jonah, Q. Moses, **A. Babatunde**, M. Ajao-Olarinoye, D. Bammeke. *LLMs for Agentic Home Energy Management.* Preprint, 2026. [arXiv:2607.04569](https://arxiv.org/abs/2607.04569)
+- **A. Babatunde**, M. England, A. Sadeghimanesh. *Optimising Cylindrical Algebraic Coverings for Use in SMT by Solving a Set Covering Problem with Reasons.* Preprint, 2026. [arXiv:2601.14424](https://arxiv.org/abs/2601.14424)
+- M. Ajao-Olarinoye, **A. Babatunde**, A. Sadeghimanesh, F. He, M. England. *Physics-Informed Multi-Quantile Forecasting for Risk-Averse NHS Critical-Care Surge Allocation.* UKCI 2026, Springer, in press. [Coventry Pure](https://pureportal.coventry.ac.uk/en/publications/physics-informed-multi-quantile-forecasting-for-risk-averse-nhs-c/)
+- S. Jonah, Q. Moses, **A. Babatunde**, M. Ajao-Olarinoye, D. Bammeke. *Adaptive Weather-Aware Home Energy Management through Large Language Model-Based Appliance Scheduling.* Preprint, SSRN. [doi:10.2139/ssrn.7289632](https://doi.org/10.2139/ssrn.7289632)
+- **A. T. Babatunde**. *Encoding the Set Covering Problem with Reasons as a QUBO: Equivalence, Beasley Pre-Reduction, and Post-Q Variable Fixing.* Technical report, version 2. [Source](https://github.com/ToluPeazy/scpr-qubo/tree/main/paper)
+
+Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=LrChnoIAAAAJ).
+
+## Tools I use
+
+**Evaluation and AI:** Inspect, scikit-learn, Ollama  
+**Optimisation:** HiGHS, SciPy, PuLP, D-Wave Ocean SDK (dimod, dwave-system)  
+**Engineering:** Python, SQL, Bash, FastAPI, Streamlit, Docker, pytest, GitHub Actions  
+**Data:** pandas, NumPy, Matplotlib, Power BI
+
+## Background
+
+- PhD Computational Mathematics, Coventry University (2026)
+- Finalist, STEM for Britain, UK Parliament (2024)
+- Speaker: OR68, Nottingham (2026); International Congress on Mathematical Software, Durham (2024)
+- Delegate, British Council UK-Pakistan Mobility Programme (2023)
+- Member of The OR Society and the Chartered Management Institute (MCMI)
+
+## Contact
+
+I'd like to hear from people working on AI agent evaluation, outside audits of AI systems, or combinatorial optimisation.
+
+[LinkedIn](https://linkedin.com/in/tolu-babatunde-0ba37739) | [ORCID](https://orcid.org/0000-0001-7186-1092) | [Google Developer profile](https://g.dev/tolupeazy) | [Email](mailto:babatunde.tolulope@outlook.com)
